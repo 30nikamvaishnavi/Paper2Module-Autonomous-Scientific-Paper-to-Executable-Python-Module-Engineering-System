@@ -1,0 +1,12 @@
+[
+  {"id": "bench_01_black_scholes", "title": "Black-Scholes-Merton European Option Pricing", "domain": "quantitative_finance", "reference": "Black & Scholes (1973)"},
+  {"id": "bench_02_sir_rk4", "title": "Kermack-McKendrick SIR Compartmental ODE (RK4)", "domain": "mathematical_modeling", "reference": "Kermack & McKendrick (1927)"},
+  {"id": "bench_03_ornstein_uhlenbeck", "title": "Ornstein-Uhlenbeck Mean-Reverting Stochastic Process", "domain": "quantitative_finance", "reference": "Uhlenbeck & Ornstein (1930)"},
+  {"id": "bench_04_kalman_1d", "title": "Discrete-Time Scalar Kalman Filter State Estimation", "domain": "statistical_algorithms", "reference": "Kalman (1960)"},
+  {"id": "bench_05_ridge_gd", "title": "L2 Tikhonov Ridge Regression Optimization", "domain": "numerical_optimization", "reference": "Hoerl & Kennard (1970)"},
+  {"id": "bench_06_conjugate_gradient", "title": "Conjugate Gradient Solver for SPD Linear Systems", "domain": "numerical_optimization", "reference": "Hestenes & Stiefel (1952)"},
+  {"id": "bench_07_newton_raphson", "title": "Damped Newton-Raphson Nonlinear Root Finding", "domain": "physics_scientific_computing", "reference": "Quadratic Convergence Formulation"},
+  {"id": "bench_08_metropolis_hastings", "title": "Metropolis-Hastings Markov Chain Monte Carlo Sampler", "domain": "statistical_algorithms", "reference": "Hastings (1970)"},
+  {"id": "bench_09_markowitz_two_asset", "title": "Markowitz Minimum-Variance Portfolio Optimization", "domain": "quantitative_finance", "reference": "Markowitz (1952)"},
+  {"id": "bench_10_heat_explicit_fdm", "title": "1D Heat Diffusion PDE via Explicit Finite Difference Scheme", "domain": "physics_scientific_computing", "reference": "Courant-Friedrichs-Lewy Formulation"}
+]

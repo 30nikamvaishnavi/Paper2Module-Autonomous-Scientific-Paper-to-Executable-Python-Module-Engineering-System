@@ -1,0 +1,8 @@
+{
+  "name": "Paper2Module",
+  "description": "Autonomous scientific paper-to-executable Python module engineering platform with multi-agent analysis, human-in-the-loop specification review, isolated sandbox testing, and research verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
